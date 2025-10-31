@@ -1,0 +1,54 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Vite caches and temp files
+.vite/
+.vite-temp/
+vite.config.timestamp-*.mjs
+
+# Local environment variables
+.env
+.env.local
+.env.*.local
+
+# Editor settings
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Package manager caches
+.pnpm-store/
+.cache/
+.npm/
+.yarn/
+
+# Test / coverage output
+coverage/
+*.tsbuildinfo
+
+# Optional: lockfiles for other package managers (if you use only npm)
+# yarn.lock
+# pnpm-lock.yaml
+
