@@ -12,6 +12,10 @@ node_modules/
 
 # Build output
 dist/
+dist-pages/
+/cv.docx
+/.local/
+/demos/
 dist-ssr/
 
 # Vite caches and temp files
